@@ -1,15 +1,30 @@
 # Staré podstránky -> nové sekcie (301)
+# Pravidlá sú citlivé na veľké písmená a lomku na konci, preto sú tu všetky varianty,
+# ktoré Google pozná (Search Console → Stránky → Nenájdené 404).
 /oMne       /#o-mne               301
+/oMne/      /#o-mne               301
 /omne       /#o-mne               301
+/omne/      /#o-mne               301
 /oTebe      /#co-si-myslim        301
+/oTebe/     /#co-si-myslim        301
 /otebe      /#co-si-myslim        301
+/otebe/     /#co-si-myslim        301
 /sluzby     /workshopy            301
+/sluzby/    /workshopy            301
 /klienti    /#kde-ma-bolo-vidiet  301
+/klienti/   /#kde-ma-bolo-vidiet  301
 /bushido    /#bushido             301
+/bushido/   /#bushido             301
 /hurray     /                     301
+/hurray/    /                     301
 /page-2     /                     301
+/page-2/    /                     301
 /BudHrdinaOnline.html          /   301
 /BudHrdinaOnline               /   301
+/BudHrdinaOnline/              /   301
+/budhrdinaonline.html          /   301
+/budhrdinaonline               /   301
+/budhrdinaonline/              /   301
 /dusan_brandbook.pdf           /   301
 /veronika_gall_brandbook.pdf   /   301
 /favicon.ico   /favicon-32x32.png  301
