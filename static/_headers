@@ -15,3 +15,9 @@
 
 /page-data/*
   Cache-Control: public, max-age=0, must-revalidate
+
+/wrapped
+  X-Robots-Tag: noindex, nofollow
+
+/wrapped/*
+  X-Robots-Tag: noindex, nofollow

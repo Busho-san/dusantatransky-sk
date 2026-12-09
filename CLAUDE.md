@@ -12,6 +12,9 @@ Anglická verzia je dusantatransky.com (repozitár Busho-san/dusantatransky-com)
 - Všetky externé odkazy: `src/data/links.js`
 - Najbližšie akcie: `src/data/upcoming.json` (položky s dátumom v minulosti sa nezobrazia)
 - SEO, canonical, hreflang: `src/components/seo.js`, JSON-LD v `src/pages/index.js`
+- /wrapped (Dušan Wrapped 2026): texty a adresáti v `src/data/wrapped.content.json`, komponenty
+  v `src/components/wrapped/`, OG obrázok `static/wrapped-og.png`. Stránka je noindex, mimo menu a sitemapy.
+  Nový adresát = nový kľúč v `recipients` (odkaz `/wrapped?for=kluc`).
 - Presmerovania starých adries: `static/_redirects`; `static/robots.txt`, `static/sitemap.xml`
 
 ## Pravidlá textov
