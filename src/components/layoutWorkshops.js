@@ -296,7 +296,7 @@ const LayoutWorkshops = () => (
               <span>rokov</span>
             </div>
             <div className="stat">
-              <b>100+</b>
+              <b>200+</b>
               <span>značiek</span>
             </div>
           </div>

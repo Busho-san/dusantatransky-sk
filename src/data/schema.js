@@ -13,7 +13,7 @@ export const person = {
   image: SK + "/dusan-tatransky.jpg",
   jobTitle: "Creative & Strategy Director",
   description:
-    "Creative & Strategy Director v Promiseo a lektor AI. Viac ako 15 rokov v marketingu, vyše 100 značiek. Vedie praktické AI workshopy pre firmy na Slovensku.",
+    "Creative & Strategy Director v Promiseo a lektor AI. Viac ako 15 rokov v marketingu, vyše 200 značiek. Vedie praktické AI workshopy pre firmy na Slovensku.",
   worksFor: {
     "@type": "Organization",
     name: "Promiseo",

@@ -122,7 +122,7 @@ const Hero = () => (
       </h1>
       <h3 className="subtitle">Beriem to osobne.</h3>
       <p className="lead">
-        Som Dušan. Už vyše pätnásť rokov sa živím marketingom a rukami mi prešlo vyše 100 značiek. Umelú inteligenciu študujem, používam a učím o nej. Firmám ukazujem, ako s ňou pracovať a neodovzdať jej pritom aj svoju dušu.
+        Som Dušan. Už vyše pätnásť rokov sa živím marketingom a rukami mi prešlo vyše 200 značiek. Umelú inteligenciu študujem, používam a učím o nej. Firmám ukazujem, ako s ňou pracovať a neodovzdať jej pritom aj svoju dušu.
       </p>
       <p className="roles">
         Creative &amp; Strategy Director v Promiseo · lektor AI · zakladateľ Destinion a Fatal Recall
