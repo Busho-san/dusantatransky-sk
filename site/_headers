@@ -21,3 +21,7 @@
 
 /wrapped/*
   X-Robots-Tag: noindex, nofollow
+
+/freelo.pdf
+  X-Robots-Tag: noindex, nofollow
+  ! Content-Security-Policy
