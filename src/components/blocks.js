@@ -80,6 +80,7 @@ const SectionWrapper = styled.section`
   background: ${p => tones[p.tone].bg};
   padding: 90px 0;
   position: relative;
+  overflow-x: clip;
   * {
     color: ${p => tones[p.tone].fg};
   }

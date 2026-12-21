@@ -24,6 +24,12 @@ import upcoming from "../data/upcoming.json"
 import dusanstvo_landing from "../images/dusanstvo_landing.jpg"
 import workshopy_home from "../images/workshopy_home.jpg"
 import dusanstvo_omne from "../images/dusanstvo_omne.jpg"
+import nazivo_1 from "../images/nazivo_1.jpg"
+import nazivo_2 from "../images/nazivo_2.jpg"
+import nazivo_3 from "../images/nazivo_3.jpg"
+import nazivo_4 from "../images/nazivo_4.jpg"
+import nazivo_5 from "../images/nazivo_5.jpg"
+import nazivo_6 from "../images/nazivo_6.jpg"
 
 /* ---------- hero (z pôvodného layout.js) ---------- */
 
@@ -360,6 +366,69 @@ const EventList = styled.ul`
   }
 `
 
+// Pás fotiek z vystúpení cez celú šírku okna (predel v sekcii Dušan naživo).
+// Čiernobiele, farbu dostanú pri prejdení myšou. Na mobile sa posúvajú do strany.
+const STAGE_PHOTOS = [
+  nazivo_1,
+  nazivo_2,
+  nazivo_3,
+  nazivo_4,
+  nazivo_5,
+  nazivo_6,
+]
+
+const StageStrip = styled.ul`
+  list-style: none;
+  width: 100vw;
+  margin: 48px 0 48px calc(50% - 50vw);
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+  background: var(--black);
+  border-top: 6px solid var(--black);
+  border-bottom: 6px solid var(--black);
+  li {
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+  }
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: grayscale(1) contrast(1.1);
+    transition: filter 0.4s ease, transform 0.6s ease;
+  }
+  @media (hover: hover) {
+    li:hover img {
+      filter: none;
+      transform: scale(1.04);
+    }
+  }
+  @media (max-width: 1000px) {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 62%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    &::-webkit-scrollbar {
+      display: none;
+    }
+    li {
+      scroll-snap-align: start;
+    }
+  }
+  @media (max-width: 1000px) and (min-width: 600px) {
+    grid-auto-columns: 34%;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    img {
+      transition: none;
+    }
+  }
+`
+
 const KdeMaBoloVidiet = () => {
   const today = new Date().toISOString().slice(0, 10)
   const next = upcoming.filter(item => item.date >= today)
@@ -391,7 +460,20 @@ const KdeMaBoloVidiet = () => {
           </EventList>
         </>
       )}
-      <Rule style={{ marginTop: 36 }}>
+      <StageStrip aria-label="Dušan Tatranský na pódiu">
+        {STAGE_PHOTOS.map(src => (
+          <li key={src}>
+            <img
+              loading="lazy"
+              src={src}
+              alt="Dušan Tatranský na pódiu"
+              width="720"
+              height="900"
+            />
+          </li>
+        ))}
+      </StageStrip>
+      <Rule>
         <h3>Médiá a pódiá</h3>
         <BlokRight>
           <p>TV Markíza · konferencia HN Stratégie · Pecha Kucha Night Prešov · IGNITE</p>
