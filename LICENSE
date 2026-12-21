@@ -1,5 +1,6 @@
-The MIT License (MIT)
+MIT License
 
+Copyright (c) 2026 Dušan Tatranský
 Copyright (c) 2015 gatsbyjs
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -20,3 +21,9 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
+---
+
+The MIT License above covers the source code only. Texts, photographs, logos,
+illustrations, fonts, PDF documents and other content in src/images, src/fonts
+and static are not licensed under MIT. Content © Dušan Tatranský, all rights
+reserved, unless a third-party license applies.
